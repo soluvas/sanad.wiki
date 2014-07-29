@@ -131,6 +131,28 @@ Example:
 }
 ```
 
+Contoh:
+
+```js
+{
+  "transliterations": [
+	{
+	  "adoc" : "taqobalallahu minna wa minkum",
+	  "html" : "taqobalallahu minna wa minkum",
+	  "spellings" : [ {
+		"claims" : [ ],
+		"id" : "47deb267-1621-4617-b25d-a422e119959e",
+		"description" : "perhatikan ba dobel: taqoBBalallahu (تقبل الله منا ومنكم)",
+		"descriptionHtml" : "perhatikan ba dobel: taqoBBalallahu (تقبل الله منا ومنكم)",
+		"spelling" : "casual"
+	  } ],
+	  "normalized" : "taqobalallahu minna wa minkum",
+	  "numeronym" : null,
+	  "id" : "022ca10b-0944-4dba-989d-43b6b9e0041b"
+	}
+  ]
+}
+```
 #### GET
 
 Query parameters:
