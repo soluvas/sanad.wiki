@@ -1,4 +1,4 @@
-Sanad in technical perspective is a distributed, collaborative link:https://en.m.wikipedia.org/wiki/Reason_maintenance(truth maintenance system).
+Sanad in technical perspective is a distributed, collaborative link:https://en.m.wikipedia.org/wiki/Reason_maintenance[truth maintenance system].
 
 Input data (justifikasi) dinamakan `Testimony`, yang diinputkan oleh user tervalidasi. User memiliki tingkatan berdasarkan jumlah & kualitas kontribusi, skill, kompetensi, dll.
 
