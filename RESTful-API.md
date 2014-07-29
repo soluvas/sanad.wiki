@@ -50,6 +50,8 @@
 * API menuruti kaidah [JSON API](http://jsonapi.org/)
 * Dokumentasi RESTful API normatif akan disediakan dalam format [Swagger 1.x](http://swagger.wordnik.com/)
 * Implementasi server-side menggunakan [Spring HATEOAS](http://spring.io/guides/gs/rest-hateoas/)
+* Data modeling menggunakan kaidah [Linked Data](http://linkeddata.org), [schema.org](http://schema.org), [SKOS](http://www.w3.org/TR/skos-reference/)
+* Markup language AsciiDoc
 
 ### `annotate`
 
