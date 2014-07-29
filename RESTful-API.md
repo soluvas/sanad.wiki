@@ -43,9 +43,13 @@
 > 2. **rawi**-nya, bagaimana kredibilitas sumber, apakah dikenal memilik bias? apakah pernah sengaja menyebarkan kebohongan (biar dng tujuan syiasah sekalipun)
 > 3. **sanad**, bagaimana rangkaian periwayatannya, apakah tersambung ke sumber utamanya, atau terputus. Imam Bukhari ra, mengimplementasikan metoda di atas atas 500.000 hadits dan hanya menerima 5000 buah.
 
-- [Dr.techn. Ary Setijadi Prihatmanto, ST, MT](https://www.facebook.com/notes/hendy-irawan/sanad/10154357892165456?comment_id=10154358057550456&offset=0&total_comments=6)
+ - [Dr.techn. Ary Setijadi Prihatmanto, ST, MT](https://www.facebook.com/notes/hendy-irawan/sanad/10154357892165456?comment_id=10154358057550456&offset=0&total_comments=6)
 
 ## Resources
+
+* API menuruti kaidah [JSON API](http://jsonapi.org/)
+* Dokumentasi RESTful API normatif akan disediakan dalam format [Swagger 1.x](http://swagger.wordnik.com/)
+* Implementasi server-side menggunakan [Spring HATEOAS](http://spring.io/guides/gs/rest-hateoas/)
 
 ### `annotate`
 
@@ -55,9 +59,9 @@ Example:
 
 ```js
 {
-  "data": {
-    "p0": [
+  "annotations": [
       {
+        id: "p0",
         hash: "z4 i2 w4",
         normalized: "zakat itu wajib",
         adoc: "_Zakat_ itu **wajib**.", /* Asciidoc syntax */
@@ -74,11 +78,9 @@ Example:
           "triple" /* mashhur (مَشْهُوْر) */ |
           "double" /* aziz (عَزِيْز) */ |
           "single" /* gharib (غَرِيْب) */,
-      }
-    ],
-    "p1": [...],
-    ...
-  }
+      },
+      ...
+  ],
 }
 ```
 
