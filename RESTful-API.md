@@ -123,3 +123,5 @@ API versi 0.x ini masih memiliki kelemahan di sisi _privacy_, silakan berkontrib
 
 * [Islamware Quran & hadith database](https://www.islamware.com/app/downloads)
 * [Database of Islamic hadith](http://islam-hadith.wikia.com)
+* [QaalaRasulallah.com - Comprehensive Hadith Database with interactive Chain](http://qaalarasulallah.com/)
+* [Muslim Scholars Database](http://muslimscholars.info/)
