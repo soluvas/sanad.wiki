@@ -59,7 +59,7 @@ Example:
 
 ```js
 {
-  "annotations": [
+  "annotations": [ /* Annotation object */
       {
         id: "p0",
         hash: "z4 i2 w4",
@@ -71,16 +71,34 @@ Example:
           "good" /* Ḥasan (حَسَن) */ |
           "weak" /* Ḍaʻīf (ضَعِيْف) */
         purpose: "good" | "bad", /* matan */
-        narrator: "Hendy Irawan", /* rawi */
+        narrator: { /* rawi, Person object */
+          "id": "hendy",
+          "name": "Hendy Irawan"
+        },
         successivity: /* sanad/isnād. mashhur/aziz/gharib implies "singular" ahaad (آحاد) */
-          "wording" /* mutawatir (مُتَواتِر) */ |
-          "meaning" |
-          "triple" /* mashhur (مَشْهُوْر) */ |
-          "double" /* aziz (عَزِيْز) */ |
-          "single" /* gharib (غَرِيْب) */,
+          "wording" | /* mutawatir (مُتَواتِر) in wording */
+          "meaning" | /* mutawatir only in meaning, not wording */
+          "triple" | /* mashhur (مَشْهُوْر) */
+          "double" | /* aziz (عَزِيْز) */
+          "single", /* gharib (غَرِيْب) */
+        testimonies: [
+          {
+            "person": {
+              "id": "febru",
+              "name": "Febru Wasono"
+            },
+            "creationTime": "2014-07-07T01:02:03+07:00",
+            "place": "Kediri, East Java, Indonesia",
+            "ip4": "202.132.x.x", /* full IPv4 address is logged by system, but only /32 is recorded */
+            "ip6": "3ffe:1900:4545:3:x:x:x:x", /* full IPv6 address is logged by system, but only /32 is recorded */
+            "proxy4": "202.100.120.130", /* optional. full IPv4 proxy address is logged and recorded */
+            "proxy6": "3ffe:1900:4545:3:0:1:2:3" /* optional. full IPv6 proxy address is logged and recorded */
+          },
+          ...
+        ] /* testimonies */
       },
       ...
-  ],
+  ]
 }
 ```
 
