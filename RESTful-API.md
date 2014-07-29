@@ -59,14 +59,24 @@ Example:
     "p0": [
       {
         hash: "z4 i2 w4",
-        adoc: "_Zakat_ itu **wajib**.",
-        html: "<em>Zakat</em> itu <strong>wajib</strong>.",
-        authenticity: "authentic" / Ṣaḥīḥ (صَحِيْح) | "good" / Ḥasan (حَسَن) | "weak" / Ḍaʻīf (ضَعِيْف)
+        normalized: "zakat itu wajib",
+        adoc: "_Zakat_ itu **wajib**.", /* Asciidoc syntax */
+        html: "<em>Zakat</em> itu <strong>wajib</strong>.", /* HTML format */
+        authenticity:
+          "authentic" /* Ṣaḥīḥ (صَحِيْح)*/ |
+          "good" /* Ḥasan (حَسَن) */ |
+          "weak" /* Ḍaʻīf (ضَعِيْف) */
         purpose: "good" | "bad", /* matan */
         narrator: "Hendy Irawan", /* rawi */
-        successivity: "wording" mutawatir (مُتَواتِر) | "meaning" | "triple" mashhur (مَشْهُوْر) | "double" aziz (عَزِيْز) | "single" gharib (غَرِيْب), /* sanad/isnād. mashhur/aziz/gharib implies "singular" ahaad (آحاد) */
+        successivity: /* sanad/isnād. mashhur/aziz/gharib implies "singular" ahaad (آحاد) */
+          "wording" /* mutawatir (مُتَواتِر) */ |
+          "meaning" |
+          "triple" /* mashhur (مَشْهُوْر) */ |
+          "double" /* aziz (عَزِيْز) */ |
+          "single" /* gharib (غَرِيْب) */,
       }
     ],
+    "p1": [...],
     ...
   }
 }
@@ -76,7 +86,7 @@ Example:
 
 Query parameters:
 
-* `text` (required), normalized text yang ingin di-annotate, misal "zakat itu wajib"
+* `text` (required, multiple cardinality), normalized text yang ingin di-annotate, misal "zakat itu wajib". Di response, text pertama adalah `p0`, kedua `p1`, dst.
 * `format` (optional): text | prefix (prefix numeronym) | numeronym (prefix & suffix numeronym)
 
 #### POST
