@@ -10,4 +10,36 @@ Data `Testimony` berbentuk node dalam _hypergraph_. Testimony berisi 1 atau lebi
 2. Subjek
 3. Predikat
 4. Objek
+
 Testimony memiliki masa berlaku range tanggal/waktu (preferably dengan time zone)
+
+## Claim
+
+Claim yang berupa X->literal/transliteration dimiliki oleh X.
+
+Claim yang berupa X->Y merupakan 2 sisi (transitive dengan inverse), misal X literalOf Y, maka Y.literals = [X].
+
+Claim bisa berupa
+
+1. X a Literal
+Ini mendefinisikan literal baru, misal "Allah Maha Besar", ditagging bahasa juga (id-ID)
+
+3. X (literal) literalOf Y (concept)
+
+4. X a Transliteration
+Ini mendefinisikan transliteration baru, misal "taqobbalallahu minna wa minkum"
+
+5. X (literal/transliteration) transliterationOf Y (concept)
+
+6. X (literal/transliteration) properties
+spelling: official, formal, casual, wrong, misleading
+
+## Duplicate Concepts
+
+Due to crowdsourcing, duplicate concepts are possible, and most times for simple cases they're okay.
+
+Otherwise, resolution requires adding a testimony for:
+
+1. `X relatedTo Y`. Simple informational related-to link, both concepts work as before.
+2. `X duplicateOf Y`. X is demoted ad a duplicate, but otherwise work.
+3. `X redirectsTo Y`. X's current truths are copied to Y, signed, then X itself becomes a redirect to Y. Note: the testimonies still refer to original X, as we can't modify existing testimonies.
