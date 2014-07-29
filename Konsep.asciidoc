@@ -5,6 +5,7 @@ Input data (justifikasi) dinamakan `Testimony`, yang diinputkan oleh user terval
 Kumpulan `Testimony` yang ada akan di-_derive_ oleh sistem Sanad untuk menghasilkan _current truth_ untuk masing-masing _belief_.
 
 Data `Testimony` berbentuk node dalam _hypergraph_. Testimony berisi 1 atau lebih statement, tiap statemen berupa:
+
 1. ID (agar dapat dirujuk & dibantah secara individu)
 2. Subjek
 3. Predikat
