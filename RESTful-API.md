@@ -57,7 +57,7 @@
 
 1. `TypeLink`. `a` / `rdfs:type` link. This is an instance of the referenced class.
 2. `SameAsLink`. `owl:sameAs` link. This instance or class is a synonym of the other. Usually the referenced resource is the definitive one.
-3. `Narration`. A definitive narration, e.g. using data from http://qaalarasulallah.com/
+3. `Article` / `ScholarlyArticle` / `Hadith`. A definitive narration. Every narration is an `Article`s, however can be promoted to `ScholarlyArticle` or `Hadith` by one or more testimonies. A `Hadith` is a subclass of `ScholarlyArticle`, e.g. using data from http://qaalarasulallah.com/
 4. `Variation`. A variation of one or more narration(s), the purpose is evaluated independently of the referenced narration(s).
 5. `Scholar`. Information about a person/scholar (can be deceased), which have been verified by an `Person` or `Organization`. e.g. using data from http://muslimscholars.info/
 6. Bibliography of a [CreativeWork](http://schema.org/CreativeWork), e.g. [Book](http://schema.org/Book), [NewsArticle](http://schema.org/NewsArticle), etc. 
