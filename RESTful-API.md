@@ -53,6 +53,32 @@
 
 ### `annotate`
 
+#### Annotation Types
+
+1. `TypeLink`. `a` / `rdfs:type` link. This is an instance of the referenced class.
+2. `SameAsLink`. `owl:sameAs` link. This instance or class is a synonym of the other. Usually the referenced resource is the definitive one.
+3. `Narration`. A definitive narration, e.g. using data from http://qaalarasulallah.com/
+4. `Variation`. A variation of one or more narration(s), the purpose is evaluated independently of the referenced narration(s).
+5. `Scholar`. Information about a person/scholar (can be deceased), which have been verified by an `Person` or `Organization`. e.g. using data from http://muslimscholars.info/
+6. Bibliography of a [CreativeWork](http://schema.org/CreativeWork), e.g. [Book](http://schema.org/Book), [NewsArticle](http://schema.org/NewsArticle), etc. 
+
+#### Narrator Grades
+
+The narrators of ahadith were broken up into [different grades, ranks or levels](http://muslimscholars.info/faq.htm) based on whether or not ahadith could be accepted from them. Ibn Hajar al-'Asqalani placed the narrators into twelve ranks. The ranks as named and categorized by Ibn Hajar are widely accepted but not universal.
+
+1. `companion`. Companions: The first generation of Muslims did not need testimony to their knowledge or character as Allah the Most High has already done so in the Qur'an.
+2. Awthaqun Nas (Thiqa Thiqa): These are the trustworthiest of people outside of the first generation of Muslims and this is the highest rank. They were learned scholars who were also of the most upright moral characters.
+3. Thiqat: These narrators are trustworthy in all areas including good retentive memory, but not to a superlative degree like those in the second rank.
+4. Saduq: truthful but less than rank three.
+5. Saduq Yahim: Those who are trustworthy but who sometimes made mistakes in narrating ahadith, or have some delusion.
+6. Maqbool/Layyin: Those who are accepted or acceptable. They transmitted a smaller number of ahadith, and we do not have proof against their reliability (or for them to be extraordinarily sound).
+7. Majhool al-haal/Mastur (not Thiqa): Those whose situation is not precisely known. He had students who transmitted ahadith from him, but he does not have tawtheeq, or a testimony of trustworthiness, from the scholars of ahadith. There is nothing wrong with him from that which is apparent, but we don't really know anything about him.
+8. Da'eef or weak: This means that there is nobody speaking positively on his behalf, and some of the scholars have spoken against him.
+9. Majhool or unknown: This is not the same as majhool al-haal. The majhool al-haal had more than one student narrate from him; the majhool is narrated from by only one individual, and we know nothing of him or his honesty.
+10. Matruk or abandoned: This rank covers a few categories of narrators. This includes the one who committed many mistakes, the one who has detailed criticisms against him from the scholars, or one who did not meet the requirement for moral character. Also included here are the ones upon major sins (the fasiq) and the one who is unintelligent.
+11. Muttaham bi'l kadhib: The one who was accused of lying and/or making up fake ahadith. The ahadith he narrates are considered batil.
+12. Kadhdhaab, waddaa': This is the one who is actually called a liar or fabricator. Being labeled with such a title is not the same as merely being accused of committing those acts in some instances. The ahadith he narrates are considered mawdu' or fabricated.
+
 #### Response Schema
 
 Example:
@@ -87,6 +113,7 @@ Example:
               "id": "febru",
               "name": "Febru Wasono"
             },
+            "grade": "companion | ...", /* see Narrator Grades. the grade for the _topic at hand_, at the time of testimony */
             "creationTime": "2014-07-07T01:02:03+07:00",
             "place": "Kediri, East Java, Indonesia",
             "ip4": "202.132.x.x", /* full IPv4 address is logged by system, but only /32 is recorded */
