@@ -103,7 +103,7 @@ Example:
           "id": "hendy",
           "name": "Hendy Irawan"
         },
-        successivity: /* sanad/isnād. mashhur/aziz/gharib implies "singular" ahaad (آحاد) */
+        successiveness: /* sanad/isnād. mashhur/aziz/gharib implies "singular" ahaad (آحاد) */
           "wording" | /* mutawatir (مُتَواتِر) in wording */
           "meaning" | /* mutawatir only in meaning, not wording */
           "triple" | /* mashhur (مَشْهُوْر) */
