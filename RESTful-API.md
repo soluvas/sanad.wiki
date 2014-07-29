@@ -1,0 +1,95 @@
+**Sanad RESTful API v0.1**
+
+## Scenarios
+
+### Browser Add-on
+
+1. Add-on men-_scan_ laman web yang sedang dibuka, sesuai struktur (karena bisa ada penyesuaian untuk beberapa struktur page yang dikenali, khususnya social media seperti Facebook, Twitter, atau software forum diskusi seperti vBulletin/phpBB), mengekstrak semua kalimat yang relevan
+2. Normalisasi kalimat tersebut sesuai kaidah bahasa: menstandarkan tanda baca, line ending, whitespace, kapitalisasi, dll.
+   * Maksud dari sesuai kaidah bahasa, misalnya di bahasa Indonesia tidak mengenal huruf beraksen seperti "å" maka huruf-huruf seperti diganti "a".
+   * Untuk bahasa-bahasa yang dikenali di Eropa, dilakukan normalisasi aksen.
+   * Untuk kaidah bahasa Arab, lakukan normalisasi _tashkeel_ alias menjadi Arab gundul: "بِسْمِ ٱللهِ" menjadi "بسم الله", semua alif dinormalisasi jadi "ا"
+   * Karakter yang tidak dikenali akan dibuang. 
+3. TODO: Hash teks yang dinormalisasi, misal "zakat itu wajib" -> "z4 i2 w4". (see https://github.com/soluvas/sanad/issues/4)
+4. Kirim data teks ini ke server
+5. Cocokkan data dari server dengan struktur di sisi client
+6. Lakukan anotasi DOM HTML berdasarkan data yang match
+
+### Mobile app integration
+
+1. Kumpulkan teks ingin dicek
+2. Normalisasi teks tersebut sesuai kaidah bahasa (lihat "Browser add-on" untuk detail)
+   * Optionally hashed
+3. Kirim data teks normalized/fingerprinted ini ke server
+4. Cocokkan data dari server dengan struktur di sisi client
+5. Tampilkan teks sesuai kebutuhan aplikasi dengan anotasi yang diterima
+
+### Web site / server-side integration
+
+1. Kumpulkan teks ingin dicek
+2. Normalisasi teks tersebut sesuai kaidah bahasa (lihat "Browser add-on" untuk detail)
+   * Optionally hashed
+3. Kirim data teks normalized/fingerprinted ini ke server Sanad
+4. Cocokkan data dari server Sanad dengan struktur di sisi consumer
+5. Tampilkan teks atau lakukan pengolahan data sesuai kebutuhan consumer dengan anotasi yang diterima
+
+## Concepts
+
+### Logika Periwayatan
+
+> Sebetulnya logika periwayatan sangat relevan sekarang:
+
+> 1. **matan**... tujuannya/substansinya apa, jika tujuannya menjelek-jelekkan ini harus dianggap meragukan dan harus dilihat lebih lanjut
+> 2. **rawi**-nya, bagaimana kredibilitas sumber, apakah dikenal memilik bias? apakah pernah sengaja menyebarkan kebohongan (biar dng tujuan syiasah sekalipun)
+> 3. **sanad**, bagaimana rangkaian periwayatannya, apakah tersambung ke sumber utamanya, atau terputus. Imam Bukhari ra, mengimplementasikan metoda di atas atas 500.000 hadits dan hanya menerima 5000 buah.
+
+- [Dr.techn. Ary Setijadi Prihatmanto, ST, MT](https://www.facebook.com/notes/hendy-irawan/sanad/10154357892165456?comment_id=10154358057550456&offset=0&total_comments=6)
+
+## Resources
+
+### `annotate`
+
+#### Response Schema
+
+Example:
+
+```js
+{
+  "data": {
+    "p0": [
+      {
+        hash: "z4 i2 w4",
+        adoc: "_Zakat_ itu **wajib**.",
+        html: "<em>Zakat</em> itu <strong>wajib</strong>.",
+        authenticity: "authentic" / Ṣaḥīḥ (صَحِيْح) | "good" / Ḥasan (حَسَن) | "weak" / Ḍaʻīf (ضَعِيْف)
+        purpose: "good" | "bad", /* matan */
+        narrator: "Hendy Irawan", /* rawi */
+        successivity: "wording" mutawatir (مُتَواتِر) | "meaning" | "triple" mashhur (مَشْهُوْر) | "double" aziz (عَزِيْز) | "single" gharib (غَرِيْب), /* sanad/isnād. mashhur/aziz/gharib implies "singular" ahaad (آحاد) */
+      }
+    ],
+    ...
+  }
+}
+```
+
+#### GET
+
+Query parameters:
+
+* `text` (required), normalized text yang ingin di-annotate, misal "zakat itu wajib"
+* `format` (optional): text | prefix (prefix numeronym) | numeronym (prefix & suffix numeronym)
+
+#### POST
+
+Sama seperti `GET tapi di Form Parameters, menggunakan form encoding.
+
+## Known Issues
+
+### Privacy
+
+API versi 0.x ini masih memiliki kelemahan di sisi _privacy_, silakan berkontribusi ke https://github.com/soluvas/sanad/issues/4
+
+## Useful Links
+
+* [Islamware Quran & hadith database](https://www.islamware.com/app/downloads)
+* [Database of Islamic hadith](http://islam-hadith.wikia.com)
