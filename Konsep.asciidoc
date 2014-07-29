@@ -43,3 +43,11 @@ Otherwise, resolution requires adding a testimony for:
 1. `X relatedTo Y`. Simple informational related-to link, both concepts work as before.
 2. `X duplicateOf Y`. X is demoted ad a duplicate, but otherwise work.
 3. `X redirectsTo Y`. X's current truths are copied to Y, signed, then X itself becomes a redirect to Y. Note: the testimonies still refer to original X, as we can't modify existing testimonies.
+
+## Sanad vs Forum Diskusi
+
+Sanad **bukan** forum diskusi. Sanad adalah sarana untuk menyampaikan informasi yang sudah diyakini kebenarannya (oleh sebuah kelompok) pada saat itu dan diukung oleh bukti-bukti yang juga dapat dipertanggungjawabkan. Sarana memberikan fasilitas untuk merevisi keabsahan klaim maupun bukti, namun tujuan Sanad bukan digunakan untuk spekulasi tentang klaim/bukti.
+
+Pengguna Sanad wajib mematuhi kode etik yaitu hanya memasukkan klaim/bukti yang memang dapat dipertanggungjawab. Pengguna yang dengan sengaja memasukkan klaim/bukti yang lemah apalagi berulang-ulang akan mendapat sanksi.
+
+Forum diskusi dapat digunakan untuk untuk berdiskusi tentang suatu klaim, dan setelah klaim tersebut disepakati maka dapat dimasukkan ke Sanad dengan merujuk ke forum diskusi tersebut sebagai bukti.
