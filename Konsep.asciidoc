@@ -1,0 +1,5 @@
+Sanad in technical perspective is a distributed, collaborative link:https://en.m.wikipedia.org/wiki/Reason_maintenance(truth maintenance system).
+
+Input data (justifikasi) dinamakan `Testimony`, yang diinputkan oleh user tervalidasi. User memiliki tingkatan berdasarkan jumlah & kualitas kontribusi, skill, kompetensi, dll.
+
+Kumpulan `Testimony` yang ada akan di-_derive_ oleh sistem Sanad untuk menghasilkan _current truth_ untuk masing-masing _belief_.
