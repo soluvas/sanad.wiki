@@ -1,0 +1,13 @@
+Skema database dibagi 2 bagian besar yaitu:
+
+1. **Testimonies**. Data masukan dari pengguna. Pada kondisi wajar, tidak dapat diedit/dihapus tapi hanya ditambah.
+2. **Beliefs**. Hasil saat ini berdasarkan klaim yang ada, dapat berubah sewaktu-waktu tergantung testimonies dan konteks (waktu).
+
+## Testimonies
+
+1. `Testimony`. Berisi 1 atau lebih `Claim`.
+2. `Claim`.
+
+## Beliefs
+
+1. `Transliteration`. Berisi lafadz alfabet sesuai pengucapan bahasa aslinya (misal dari bahasa Arab).
