@@ -167,8 +167,7 @@ curl -v -d normalized='taqobbalallahu minna wa minkum' sanad.sanad.amidea.dev:89
         "normalized" : "taqobbalallahu minna wa minkum",
         "numeronym" : null,
         "id" : "6716d949-cfde-4911-8efc-d058a286b1f5"
-      } ],
-      "links" : [ ]
+      } ]
     }
   },
   "links" : [ ]
@@ -179,7 +178,7 @@ curl -v -d normalized='taqobbalallahu minna wa minkum' sanad.sanad.amidea.dev:89
 
 Query parameters:
 
-* `text` (required, multiple cardinality), normalized text yang ingin di-annotate, misal "zakat itu wajib". Di response, section pertama adalah `s0`, kedua `s1`, dst.
+* `normalized` (required, multiple cardinality), normalized text yang ingin di-annotate, misal "zakat itu wajib". Di response, section pertama adalah `s0`, kedua `s1`, dst.
 * `format` (optional): text | prefix (prefix numeronym) | numeronym (prefix & suffix numeronym)
 
 #### POST
