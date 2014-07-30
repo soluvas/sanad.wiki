@@ -6,7 +6,7 @@
 
 1. Add-on men-_scan_ laman web yang sedang dibuka, sesuai struktur (karena bisa ada penyesuaian untuk beberapa struktur page yang dikenali, khususnya social media seperti Facebook, Twitter, atau software forum diskusi seperti vBulletin/phpBB), mengekstrak semua kalimat yang relevan
 2. Normalisasi kalimat tersebut sesuai kaidah bahasa: menstandarkan tanda baca, line ending, whitespace, kapitalisasi, dll.
-   * Maksud dari sesuai kaidah bahasa, misalnya di bahasa Indonesia tidak mengenal huruf beraksen seperti "å" maka huruf-huruf seperti diganti "a".
+   * Maksud dari sesuai kaidah bahasa, misalnya di bahasa Indonesia tidak mengenal huruf beraksen seperti "å" maka huruf-huruf tersebut diganti "a".
    * Untuk bahasa-bahasa yang dikenali di Eropa, dilakukan normalisasi aksen.
    * Untuk kaidah bahasa Arab, lakukan normalisasi _tashkeel_ alias menjadi Arab gundul: "بِسْمِ ٱللهِ" menjadi "بسم الله", semua alif dinormalisasi jadi "ا"
    * Karakter yang tidak dikenali akan dibuang. 
@@ -89,7 +89,7 @@ Example:
 {
   "annotations": [ /* Annotation object */
       {
-        id: "p0",
+        id: "s0",
         hash: "z4 i2 w4",
         normalized: "zakat itu wajib",
         adoc: "_Zakat_ itu **wajib**.", /* Asciidoc syntax */
@@ -135,29 +135,31 @@ Contoh:
 
 ```js
 {
-  "transliterations": [
-	{
-	  "adoc" : "taqobalallahu minna wa minkum",
-	  "html" : "taqobalallahu minna wa minkum",
-	  "spellings" : [ {
-		"claims" : [ ],
-		"id" : "47deb267-1621-4617-b25d-a422e119959e",
-		"description" : "perhatikan ba dobel: taqoBBalallahu (تقبل الله منا ومنكم)",
-		"descriptionHtml" : "perhatikan ba dobel: taqoBBalallahu (تقبل الله منا ومنكم)",
-		"spelling" : "casual"
-	  } ],
-	  "normalized" : "taqobalallahu minna wa minkum",
-	  "numeronym" : null,
-	  "id" : "022ca10b-0944-4dba-989d-43b6b9e0041b"
-	}
-  ]
+  "sections" : {
+    "s0" : {
+      "transliterations" : [ {
+        "adoc" : "taqobbalallahu minna wa minkum",
+        "html" : "taqobbalallahu minna wa minkum",
+        "spellings" : [ {
+          "claims" : [ ],
+          "id" : "f4317c29-938b-48c3-9084-1a25fcb9870d",
+          "description" : "lafadznya تقبل الله منا ومنكم",
+          "descriptionHtml" : "lafadznya تقبل الله منا ومنكم",
+          "spelling" : "formal"
+        } ],
+        "normalized" : "taqobbalallahu minna wa minkum",
+        "numeronym" : null,
+        "id" : "6716d949-cfde-4911-8efc-d058a286b1f5"
+      } ]
+    }
+  }
 }
 ```
 #### GET
 
 Query parameters:
 
-* `text` (required, multiple cardinality), normalized text yang ingin di-annotate, misal "zakat itu wajib". Di response, text pertama adalah `p0`, kedua `p1`, dst.
+* `text` (required, multiple cardinality), normalized text yang ingin di-annotate, misal "zakat itu wajib". Di response, section pertama adalah `s0`, kedua `s1`, dst.
 * `format` (optional): text | prefix (prefix numeronym) | numeronym (prefix & suffix numeronym)
 
 #### POST
