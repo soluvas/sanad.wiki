@@ -83,7 +83,7 @@ The narrators of ahadith were broken up into [different grades, ranks or levels]
 
 #### Response Schema
 
-Example:
+Struktur:
 
 ```js
 {
@@ -133,6 +133,23 @@ Example:
 
 Contoh:
 
+```
+curl -v -d normalized='taqobbalallahu minna wa minkum' sanad.anad.amidea.dev:8980/annotation
+
+> POST /annotation HTTP/1.1
+> User-Agent: curl/7.35.0
+> Host: sanad.sanad.amidea.dev:8980
+> Accept: */*
+> Content-Length: 41
+> Content-Type: application/x-www-form-urlencoded
+> 
+< HTTP/1.1 200 OK
+< Server: Apache-Coyote/1.1
+< Content-Type: application/json;charset=UTF-8
+< Transfer-Encoding: chunked
+< Date: Wed, 30 Jul 2014 17:38:53 GMT
+< 
+```
 ```js
 {
   "sections" : {
@@ -150,11 +167,14 @@ Contoh:
         "normalized" : "taqobbalallahu minna wa minkum",
         "numeronym" : null,
         "id" : "6716d949-cfde-4911-8efc-d058a286b1f5"
-      } ]
+      } ],
+      "links" : [ ]
     }
-  }
+  },
+  "links" : [ ]
 }
 ```
+
 #### GET
 
 Query parameters:
