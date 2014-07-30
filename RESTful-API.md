@@ -81,7 +81,13 @@ The narrators of ahadith were broken up into [different grades, ranks or levels]
 11. `accused`. Muttaham bi'l kadhib: The one who was accused of lying and/or making up fake ahadith. The ahadith he narrates are considered batil.
 12. `liar`. Kadhdhaab, waddaa': This is the one who is actually called a liar or fabricator. Being labeled with such a title is not the same as merely being accused of committing those acts in some instances. The ahadith he narrates are considered mawdu' or fabricated.
 
-#### Response Schema
+## Dokumentasi API
+
+Dokumentasi teknis API ada di http://soluvas.github.io/sanad/
+
+### Response Schema
+
+TODO: ganti dengan Swagger API docs
 
 Struktur:
 
