@@ -158,24 +158,22 @@ curl -v -d normalized='taqobbalallahu minna wa minkum' sanad.sanad.amidea.dev:89
 ```
 ```js
 {
-  "sections" : {
-    "s0" : {
-      "transliterations" : [ {
-        "adoc" : "taqobbalallahu minna wa minkum",
-        "html" : "taqobbalallahu minna wa minkum",
-        "spellings" : [ {
-          "claims" : [ ],
-          "id" : "f4317c29-938b-48c3-9084-1a25fcb9870d",
-          "description" : "lafadznya تقبل الله منا ومنكم",
-          "descriptionHtml" : "lafadznya تقبل الله منا ومنكم",
-          "spelling" : "formal"
-        } ],
-        "normalized" : "taqobbalallahu minna wa minkum",
-        "numeronym" : null,
-        "id" : "6716d949-cfde-4911-8efc-d058a286b1f5"
-      } ]
-    }
-  },
+  "sections" : [ {
+    "transliterations" : [ {
+      "adoc" : "taqobbalallahu minna wa minkum",
+      "html" : "taqobbalallahu minna wa minkum",
+      "spellings" : [ {
+        "claims" : [ ],
+        "id" : "f4317c29-938b-48c3-9084-1a25fcb9870d",
+        "description" : "lafadznya تقبل الله منا ومنكم",
+        "descriptionHtml" : "lafadznya تقبل الله منا ومنكم",
+        "spelling" : "formal"
+      } ],
+      "normalized" : "taqobbalallahu minna wa minkum",
+      "numeronym" : null,
+      "id" : "6716d949-cfde-4911-8efc-d058a286b1f5"
+    } ]
+  } ],
   "links" : [ ]
 }
 ```
@@ -184,7 +182,7 @@ curl -v -d normalized='taqobbalallahu minna wa minkum' sanad.sanad.amidea.dev:89
 
 Query parameters:
 
-* `normalized` (required, multiple cardinality), normalized text yang ingin di-annotate, misal "zakat itu wajib". Di response, section pertama adalah `s0`, kedua `s1`, dst.
+* `normalized` (required, multiple cardinality), normalized text yang ingin di-annotate, misal "zakat itu wajib". Response masing-masing section disediakan secara berurutan.
 * `format` (optional): text | prefix (prefix numeronym) | numeronym (prefix & suffix numeronym)
 
 #### POST
