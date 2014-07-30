@@ -134,7 +134,7 @@ Struktur:
 Contoh:
 
 ```
-curl -v -d normalized='taqobbalallahu minna wa minkum' sanad.anad.amidea.dev:8980/annotation
+curl -v -d normalized='taqobbalallahu minna wa minkum' sanad.sanad.amidea.dev:8980/annotation
 
 > POST /annotation HTTP/1.1
 > User-Agent: curl/7.35.0
