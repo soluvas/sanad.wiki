@@ -11,3 +11,26 @@ Skema database dibagi 2 bagian besar yaitu:
 ## Beliefs
 
 1. `Transliteration`. Berisi lafadz alfabet sesuai pengucapan bahasa aslinya (misal dari bahasa Arab).
+
+## Pengetahuan A Priori
+
+Sebagian data dapat dimasukkan sebagai _a priori_, jadi tidak harus berupa klaim karena sudah dapat dipastikan keabsahannya berdasarkan kesepakatan universal.
+
+Contoh:
+
+1. Teks Quran bahasa Arab (114 surat)
+2. Sahih Bukhari bahasa Arab (7008 hadits)
+3. Sahih Muslim bahasa Arab (5362 hadits)
+
+Klaim dalam dimasukkan menggunakan data referensi di atas, misalnya:
+
+1. Tafsir Quran, dalam beberapa bahasa dan penafsir
+2. Transliterasi Quran, dalam beberapa pedoman
+3. Terjemahan Quran, dalam beberapa bahasa dan penerjemah
+4. Derajat hadits
+5. Derajat perawi
+6. Transliterasi hadits, dalam beberapa pedoman
+7. Terjemahan hadits, dalam beberapa bahasa dan penerjemah
+8. Tafsir hadits, dalam beberapa bahasa dan penafsir
+
+
