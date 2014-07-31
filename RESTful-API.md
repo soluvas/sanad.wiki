@@ -197,7 +197,7 @@ API versi 0.x ini masih memiliki kelemahan di sisi _privacy_, silakan berkontrib
 
 ## Useful Links
 
-* [Islamware Quran & hadith database](https://www.islamware.com/app/downloads). Delimited (CSV) file, Arabic, CP1256 encoding. To convert to UTF-8 encoding, use e.g. `iconv -f cp1256 -t utf8 hadith-0.txt -o hadith-0.unicode.txt`. Sahih Bukhari is a 45 MB UTF-8 file numbered from 1 to 7008.
+* [Islamware Quran & hadith database](https://www.islamware.com/app/downloads). Delimited (CSV) file, Arabic, CP1256 encoding. To convert to UTF-8 encoding, use e.g. `iconv -f cp1256 -t utf8 hadith-0.txt -o hadith-0.unicode.txt`. For Sahih Bukhari: 7 MB ZIP -> 24 MB CP1256 -> 45 MB UTF-8 file (5.2 MB xz), numbered from 1 to 7008.
 * [Database of Islamic hadith](http://islam-hadith.wikia.com)
 * [QaalaRasulallah.com - Comprehensive Hadith Database with interactive Chain](http://qaalarasulallah.com/)
 * [Muslim Scholars Database](http://muslimscholars.info/)
@@ -205,7 +205,7 @@ API versi 0.x ini masih memiliki kelemahan di sisi _privacy_, silakan berkontrib
 * [Hadith Collection (English, PDF)](http://hadithcollection.com/downloads.html)
 * [Imaan Star hadith software (EXE)](http://www.imaanstar.com/hadith.php)
 * [Alim.org (online only)][http://www.alim.org/library/hadith/SAD/1]
-* [Hadith Al-Islam](http://hadith.al-islam.com/Loader.aspx?pageid=698)
+* [Hadith Al-Islam](http://hadith.al-islam.com/Loader.aspx?pageid=698). عربي + English + Français + Deutsch + Türkçe + Melayu + Indonesia. Not all languages are complete.
 * [Al-Eman.com](http://www.al-eman.com/index.htm)
-* [Sunnah.com](http://sunnah.com/)
-* [The Hadith Library](http://ahadith.co.uk/)
+* [Sunnah.com](http://sunnah.com/). Arabic + English + Urdu + Indonesian, online only, **very good**.
+* [The Hadith Library](http://ahadith.co.uk/). English, online only.
