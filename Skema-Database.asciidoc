@@ -14,7 +14,7 @@ Skema database dibagi 2 bagian besar yaitu:
 
 ## Pengetahuan A Priori
 
-Sebagian data dapat dimasukkan sebagai _a priori_, jadi tidak harus berupa klaim karena sudah dapat dipastikan keabsahannya berdasarkan kesepakatan universal.
+Sebagian data dapat dimasukkan sebagai _a priori_, jadi tidak harus berupa klaim karena sudah dapat dipastikan keabsahannya berdasarkan kesepakatan universal, dan tidak akan berubah sampai kiamat.
 
 Contoh:
 
