@@ -19,8 +19,14 @@ Sebagian data dapat dimasukkan sebagai _a priori_, jadi tidak harus berupa klaim
 Contoh:
 
 1. Teks Quran bahasa Arab (114 surat)
+   * with tashkeel
+   * without tashkeel
 2. Sahih Bukhari bahasa Arab (7008 hadits)
+   * with tashkeel
+   * without tashkeel
 3. Sahih Muslim bahasa Arab (5362 hadits)
+   * with tashkeel
+   * without tashkeel
 
 Klaim dalam dimasukkan menggunakan data referensi di atas, misalnya:
 
