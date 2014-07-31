@@ -205,3 +205,7 @@ API versi 0.x ini masih memiliki kelemahan di sisi _privacy_, silakan berkontrib
 * [Hadith Collection (English, PDF)](http://hadithcollection.com/downloads.html)
 * [Imaan Star hadith software (EXE)](http://www.imaanstar.com/hadith.php)
 * [Alim.org (online only)][http://www.alim.org/library/hadith/SAD/1]
+* [Hadith Al-Islam](http://hadith.al-islam.com/Loader.aspx?pageid=698)
+* [Al-Eman.com](http://www.al-eman.com/index.htm)
+* [Sunnah.com](http://sunnah.com/)
+* [The Hadith Library](http://ahadith.co.uk/)
