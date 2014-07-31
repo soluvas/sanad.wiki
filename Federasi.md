@@ -16,4 +16,4 @@ Kriptografi GPG digunakan untuk memastikan keabsahan data menggunakan 2 digital 
 1. signature `Person` yang memberi `Testimony`
 2. signature Server tempat `Person` terdaftar yang memvalidasi data `Testimony` tersebut
 
-Setiap server memiliki keypairs masing-masing dan tidak saling mengetahui private key, hanya public key yang tersimpan dalam keyserver(s) yang disepakati (http://pgp.mit.edu)
+Setiap server memiliki keypairs masing-masing dan tidak saling mengetahui private key, hanya public key yang tersimpan dalam keyserver(s) yang disepakati yaitu [PGP Global Directory](https://keyserver.pgp.com/)
