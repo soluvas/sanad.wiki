@@ -21,6 +21,7 @@ Contoh:
 1. Teks Quran bahasa Arab (114 surat)
    * with tashkeel
    * without tashkeel
+   * perbedaan "bismillah" harap dapat dimaklumi. Saat ini Sanad menggunakan data Al-Quran Arabic dari [Tanzil.net](http://tanzil.net/) yang menyebutkan bismillah untuk semua ayat kecuali surat 9 (At-Tawbah).
 2. Sahih Bukhari bahasa Arab (7008 hadits)
    * with tashkeel
    * without tashkeel
