@@ -212,3 +212,4 @@ API versi 0.x ini masih memiliki kelemahan di sisi _privacy_, silakan berkontrib
 * [Shamela](http://shamela.ws). Arabic, 6111 books, ~2 GB zipped, 8.4 GB unzipped.
 * [Harf](http://harf.com/)
 * [Quran Database](http://www.qurandatabase.org)
+* [Quran Download](http://www.qurandownload.com/quran-database/)
