@@ -204,3 +204,4 @@ API versi 0.x ini masih memiliki kelemahan di sisi _privacy_, silakan berkontrib
 * [AQFS Easy Quran wa Hadees (72,000 ahadith, EXE, 308 MB for v4.2)](http://www.easyquranwahadees.com/downloads/), also at [Hadices](http://www.hadices.com/)
 * [Hadith Collection (English, PDF)](http://hadithcollection.com/downloads.html)
 * [Imaan Star hadith software (EXE)](http://www.imaanstar.com/hadith.php)
+* [Alim.org (online only)][http://www.alim.org/library/hadith/SAD/1]
