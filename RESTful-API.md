@@ -197,7 +197,7 @@ API versi 0.x ini masih memiliki kelemahan di sisi _privacy_, silakan berkontrib
 
 ## Useful Links
 
-* [Islamware Quran & hadith database](https://www.islamware.com/app/downloads). Delimited (CSV) file, Arabic, CP1256 encoding. To convert to UTF-8 encoding, use e.g. `iconv -f cp1256 -t utf8 hadith-0.txt -o hadith-0.unicode.txt`
+* [Islamware Quran & hadith database](https://www.islamware.com/app/downloads). Delimited (CSV) file, Arabic, CP1256 encoding. To convert to UTF-8 encoding, use e.g. `iconv -f cp1256 -t utf8 hadith-0.txt -o hadith-0.unicode.txt`. Sahih Bukhari is a 45 MB UTF-8 file numbered from 1 to 7008.
 * [Database of Islamic hadith](http://islam-hadith.wikia.com)
 * [QaalaRasulallah.com - Comprehensive Hadith Database with interactive Chain](http://qaalarasulallah.com/)
 * [Muslim Scholars Database](http://muslimscholars.info/)
