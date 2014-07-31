@@ -213,3 +213,4 @@ API versi 0.x ini masih memiliki kelemahan di sisi _privacy_, silakan berkontrib
 * [Harf](http://harf.com/)
 * [Quran Database](http://www.qurandatabase.org)
 * [Quran Download](http://www.qurandownload.com/quran-database/)
+* [Tanzil.net - Online Quran](http://tanzil.net/). Used as the source of [Quran Database](http://www.qurandatabase.org), licensed under [Creative Commons Attribution No Derivatives 3.0](https://spdx.org/licenses/CC-BY-ND-3.0).
