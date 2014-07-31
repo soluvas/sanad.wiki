@@ -201,6 +201,6 @@ API versi 0.x ini masih memiliki kelemahan di sisi _privacy_, silakan berkontrib
 * [Database of Islamic hadith](http://islam-hadith.wikia.com)
 * [QaalaRasulallah.com - Comprehensive Hadith Database with interactive Chain](http://qaalarasulallah.com/)
 * [Muslim Scholars Database](http://muslimscholars.info/)
-* [Hadices (72,000 ahadith, EXE, 308 MB for v4.2)](http://www.hadices.com/)
+* [AQFS Easy Quran wa Hadees (72,000 ahadith, EXE, 308 MB for v4.2)](http://www.easyquranwahadees.com/downloads/), also at [Hadices](http://www.hadices.com/)
 * [Hadith Collection (English, PDF)](http://hadithcollection.com/downloads.html)
 * [Imaan Star hadith software (EXE)](http://www.imaanstar.com/hadith.php)
