@@ -209,3 +209,4 @@ API versi 0.x ini masih memiliki kelemahan di sisi _privacy_, silakan berkontrib
 * [Al-Eman.com](http://www.al-eman.com/index.htm)
 * [Sunnah.com](http://sunnah.com/). Arabic + English + Urdu + Indonesian, online only, **very good**.
 * [The Hadith Library](http://ahadith.co.uk/). English, online only.
+* [Shamela](http://shamela.ws). Arabic, 6111 books, ~2 GB zipped, 8.4 GB unzipped.
