@@ -1,4 +1,4 @@
-Federasi memungkinkan beberapa server mengelola data Sanad secara bersama-sama. Secara teknis, federasi mengimplementasikan link:http://en.wikipedia.org/wiki/Peer-to-peer:[distributed computing peer-to-peer].
+Federasi memungkinkan beberapa server mengelola data Sanad secara bersama-sama. Secara teknis, federasi mengimplementasikan [distributed computing peer-to-peer](http://en.wikipedia.org/wiki/Peer-to-peer).
 
 Federasi Sanad mempunyai dasar kolaborasi dan perjanjian kode etik yang wajib dipatuhi semua pengelola server.
 
